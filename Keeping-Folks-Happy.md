@@ -18,7 +18,7 @@ Townsfolk eat from chests and barrels in the **General Store**. Cooked food is b
 
 ## Mood
 
-**Lifts it:** sleep in their own bed, good food, the saloon and its piano, a doc, church, weddings and the rodeo.
+**Lifts it:** sleep in their own bed, good food, the saloon and its piano, a doc, church, weddings, carols round the Christmas tree and the rodeo.
 
 **Drags it down:** getting hurt, a neighbour dying, crowded rooms and hard work.
 

@@ -8,7 +8,7 @@ Put one down outside any other town to found a town reaching about **120 blocks*
 
 ## The bell
 
-Hang a bell close to the well. Ring it on a quiet day to call everyone over. During a raid it's the alarm: folks run indoors and the lawmen gather. The town rings it itself when outlaws come, and for church.
+Hang a bell close to the well. Ring it on a quiet day to call everyone over. During a raid it's the alarm: folks run indoors and the lawmen gather. The town rings it itself when outlaws come, for church and for carols.
 
 ## The notice board
 
@@ -21,3 +21,7 @@ The land agent sells a **Windmill**. Use it on the well to raise a tower over it
 ## The Town Hall and the mayor
 
 With the windmill up, buy a **Town Hall** deed and put a chest inside for the strongbox. Then hire a **Mayor**, who collects taxes into it each day.
+
+## The Christmas tree
+
+Craft a **Christmas Tree** and put it up anywhere in town, with open ground around it. As work ends each day the bell calls everyone to it: they join hands in a ring round the tree, sing a couple of carols and go home the happier for it. It's Christmas for as long as the tree stands.

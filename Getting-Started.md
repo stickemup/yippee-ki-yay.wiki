@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Install **Fabric Loader** for **Minecraft 26.3** from [fabricmc.net](https://fabricmc.net).
+1. Install **Fabric Loader** for **Minecraft 26.4.1** from [fabricmc.net](https://fabricmc.net).
 2. Download the mod from Modrinth (coming soon) and put the jar in your `mods` folder.
 3. **Fabric API is built into the jar**, so there's nothing else to download.
 
